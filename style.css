@@ -1,0 +1,26 @@
+/* --- Table of Contents ---
+1.0 - Global Styles & Resets
+2.0 - Typography
+3.0 - Forms & Accessibility
+--------------------------- */
+
+/* --- 1.0 - Global Styles & Resets --- */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- 2.0 - Typography --- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- 3.0 - Forms & Accessibility --- */
+/* Custom focus ring for better visibility and branding */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  --tw-ring-color: #C49A48; /* dorado-ocre */
+  box-shadow: 0 0 0 2px var(--tw-ring-color);
+}
